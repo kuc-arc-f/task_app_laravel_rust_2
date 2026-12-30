@@ -31,3 +31,5 @@ C++ API Laravel Rust , Task App example
 ***
 ### blog
 
+https://zenn.dev/knaka0209/scraps/2bef00f05120be
+
